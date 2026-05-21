@@ -1,0 +1,79 @@
+{
+  "presets": [
+    {
+      "name": "Fantasy Mage (Illustrious XL)",
+      "base_model": "illustriousXL_v01.safetensors",
+      "workflow": "sdxl_scribble.json",
+      "positive": "1girl, fantasy mage, long silver hair, blue glowing eyes, elegant fantasy robes, magical staff, glowing particles, detailed anime art, masterpiece, best quality",
+      "negative": "low quality, blurry, bad anatomy, extra fingers, deformed, worst quality",
+      "steps": 30,
+      "cfg": 6.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "controlnet": "scribble",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "Cyberpunk Girl (AnimaPencilXL)",
+      "base_model": "animaPencilXL_v500.safetensors",
+      "workflow": "sdxl_scribble.json",
+      "positive": "1girl, cyberpunk jacket, neon lights, short silver hair, futuristic city background, glowing eyes, pencil sketch style, detailed anime art, masterpiece",
+      "negative": "low quality, blurry, deformed, worst quality",
+      "steps": 28,
+      "cfg": 6.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "controlnet": "scribble",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "JRPG Heldin (NovaAnime XL)",
+      "base_model": "novaAnimeXL_ilV100.safetensors",
+      "workflow": "sdxl_scribble.json",
+      "positive": "1girl, jrpg heroine, fantasy armor, long flowing hair, confident expression, dramatic lighting, detailed anime art, masterpiece, best quality",
+      "negative": "bad anatomy, blurry, low detail, worst quality",
+      "steps": 30,
+      "cfg": 6.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "denoise": 1.0,
+      "controlnet": "scribble",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "Dark Villain (Anything V3)",
+      "base_model": "Anything-V3.0-pruned-fp16.safetensors",
+      "workflow": "sd15_scribble.json",
+      "positive": "1girl, dark fantasy villain, black ornate armor, glowing red eyes, dramatic lighting, dark atmosphere, masterpiece, anime style",
+      "negative": "low quality, cartoon, deformed",
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "controlnet": "scribble",
+      "width": 512,
+      "height": 768
+    },
+    {
+      "name": "Anime Sketch (CatCitron IL)",
+      "base_model": "catCitronAnimeTreasure_ilV9.safetensors",
+      "workflow": "sdxl_scribble.json",
+      "positive": "1girl, beautiful anime character, detailed face, expressive eyes, flowing outfit, soft lighting, masterpiece, best quality, illustrious style",
+      "negative": "low quality, blurry, bad anatomy, worst quality, deformed",
+      "steps": 28,
+      "cfg": 6.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "controlnet": "scribble",
+      "width": 1024,
+      "height": 1024
+    }
+  ]
+}

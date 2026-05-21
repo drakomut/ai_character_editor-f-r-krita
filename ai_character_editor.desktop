@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=ai_character_editor
+X-Krita-Manual=Manual.html
+Name=AI Character Editor
+Comment=Generate anime characters via ComfyUI directly in Krita
